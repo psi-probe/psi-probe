@@ -219,7 +219,7 @@
         <deploy.plugin>3.2.0</deploy.plugin>
         <enforcer.plugin>3.7.0</enforcer.plugin>
         <formatter.plugin>2.29.0</formatter.plugin>
-        <git-commit.plugin>10.0.1</git-commit.plugin>
+        <git-commit.plugin>10.0.2</git-commit.plugin>
         <gpg.plugin>3.2.8</gpg.plugin>
         <impsort.plugin>1.13.0</impsort.plugin>
         <install.plugin>3.2.0</install.plugin>
