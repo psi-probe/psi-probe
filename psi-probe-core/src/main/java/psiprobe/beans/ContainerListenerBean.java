@@ -315,7 +315,7 @@ public class ContainerListenerBean implements NotificationListener {
             .setSecure(Boolean.parseBoolean(JmxTools.getStringAttr(server, objectName, "secure")));
         connector.setPort(JmxTools.getIntAttr(server, objectName, "port"));
         connector.setLocalPort(JmxTools.getIntAttr(server, objectName, "localPort"));
-        connector.setSchema(JmxTools.getStringAttr(server, objectName, "schema"));
+        connector.setSchema(JmxTools.getStringAttr(server, objectName, "scheme"));
       }
 
       ObjectName grpName = threadPoolObjectName.getGlobalRequestProcessorName();
