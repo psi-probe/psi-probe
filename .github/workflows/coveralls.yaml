@@ -1,6 +1,6 @@
 name: Coveralls
 
-on: [push, pull_request]
+on: [workflow_dispatch, push, pull_request]
 
 permissions: read-all
 
@@ -20,7 +20,7 @@ jobs:
         with:
           cache: maven
           distribution: temurin
-          java-version: 27
+          java-version: 25
       - name: Run the build
         run: ./mvnw install --batch-mode --no-transfer-progress --quiet --show-version -Dlicense.skip=true
       - name: Report Coverage to Coveralls for Pull Requests
